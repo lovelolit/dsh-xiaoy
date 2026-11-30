@@ -1,0 +1,56 @@
+{
+  "name": "dsh-xiaoy",
+  "version": "0.1.0",
+  "description": "小Y：桌宠 + 模型对话 + 记忆 + 陪看（DeepSeek Harness 插件）",
+  "license": "MIT",
+  "type": "module",
+  "private": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "pet-host.js",
+    "memory.js",
+    "distill.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale",
+    "docs",
+    "persona",
+    "pet-shell",
+    "pet",
+    "tools",
+    "data",
+    "runtime",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "desktop-pet",
+    "electron",
+    "llm"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}

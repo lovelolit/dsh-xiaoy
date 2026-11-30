@@ -1,0 +1,53 @@
+{
+  "own": {
+    "name": "小Y",
+    "dir": "D:\\GPT-Sovits\\GPT-SoVITS Fabric\\User_Data\\characters\\y",
+    "gpt": "D:\\GPT-Sovits\\GPT-SoVITS Fabric\\User_Data\\characters\\y\\models\\gpt.ckpt",
+    "sovits": "D:\\GPT-Sovits\\GPT-SoVITS Fabric\\User_Data\\characters\\y\\models\\sovits.pth",
+    "ref": "D:\\GPT-Sovits\\GPT-SoVITS Fabric\\User_Data\\characters\\y\\dataset\\audios\\XiaoY-0011.wav",
+    "prompt": "呵呵，不过现在想来，也是一件很有意思的事情吧",
+    "prompt_lang": "zh",
+    "text_lang": "all_zh",
+    "version": "v5dev",
+    "note": "自己那副嗓子"
+  },
+  "kotone": {
+    "name": "渊上琴音",
+    "dir": "C:\\\\GPT-Sovits\\\\GPT-SoVITS Fabric\\\\User_Data\\\\characters\\\\<角色目录>",
+    "gpt": "<角色目录>\\\\models\\\\gpt.ckpt",
+    "sovits": "<角色目录>\\\\models\\\\sovits.pth",
+    "ref": "tools\\\\voice-refs\\\\kotone.wav",
+    "prompt": "いい天気……午後はマリンスーツを干さないと。",
+    "prompt_lang": "ja",
+    "text_lang": "ja",
+    "version": "v5turbo",
+    "note": "日语声，读日语（中文先翻成日语再念）",
+    "translate": "ja"
+  },
+  "arona": {
+    "name": "阿洛娜",
+    "dir": "C:\\\\GPT-Sovits\\\\GPT-SoVITS Fabric\\\\User_Data\\\\characters\\\\<角色目录>",
+    "gpt": "<角色目录>\\\\models\\\\gpt.ckpt",
+    "sovits": "<角色目录>\\\\models\\\\sovits.pth",
+    "ref": "tools\\\\voice-refs\\\\arona.wav",
+    "prompt": "通常授業！課外授業！自由時間！どれを選びますか？",
+    "prompt_lang": "ja",
+    "text_lang": "ja",
+    "version": "v5turbo",
+    "note": "日语声，读日语（中文先翻成日语再念）",
+    "translate": "ja"
+  },
+  "mika": {
+    "name": "圣园未花",
+    "dir": "C:\\\\GPT-Sovits\\\\GPT-SoVITS Fabric\\\\User_Data\\\\characters\\\\<角色目录>",
+    "gpt": "<角色目录>\\\\models\\\\gpt.ckpt",
+    "sovits": "<角色目录>\\\\models\\\\sovits.pth",
+    "ref": "tools\\\\voice-refs\\\\mika.wav",
+    "prompt": "私も昔、これと似たようなの持ってたなぁ…。",
+    "prompt_lang": "ja",
+    "text_lang": "ja",
+    "version": "v5turbo",
+    "note": "日语声，读日语（中文先翻成日语再念）",
+    "translate": "ja"
+  }
+}

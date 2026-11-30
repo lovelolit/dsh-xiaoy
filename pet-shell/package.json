@@ -1,0 +1,7 @@
+{
+  "name": "xiaoy-pet-shell",
+  "version": "0.1.0",
+  "private": true,
+  "main": "main.js",
+  "description": "小Y 桌宠窗口（Electron 壳），由 dsh-xiaoy 宿主启动"
+}

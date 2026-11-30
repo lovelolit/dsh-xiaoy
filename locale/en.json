@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "XiaoY",
+    "description": "XiaoY's own settings page: model endpoint (including local models), persona files, in-plugin conversation, desktop pet appearance, and environment self-check.",
+    "detail": "docs/DETAIL.md"
+  },
+  "nav": "XiaoY"
+}

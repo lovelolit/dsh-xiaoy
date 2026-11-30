@@ -1,0 +1,14 @@
+{
+  "own": {
+    "name": "小Y",
+    "dir": "<Fabric>/User_Data/characters/y",
+    "gpt": "<Fabric>/User_Data/characters/y/models/gpt.ckpt",
+    "sovits": "<Fabric>/User_Data/characters/y/models/sovits.pth",
+    "ref": "..\\assets\\voice\\XiaoY-0011.wav",
+    "prompt": "呵呵，不过现在想来，也是一件很有意思的事情吧",
+    "prompt_lang": "zh",
+    "text_lang": "all_zh",
+    "version": "v5dev",
+    "note": "自带音色：需要用 Release 里的权重或自己训练的 GPT-SoVITS 音色，配 XIAOY_OWN_REF / XIAOY_OWN_REF_TEXT"
+  }
+}

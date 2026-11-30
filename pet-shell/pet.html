@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>小Y</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: transparent; overflow: hidden; }
+  body { position: relative; -webkit-user-select: none; user-select: none; cursor: default; }
+
+  /* 视频区：顶上留 88px 给气泡，视频按 16:9 铺满这一块 */
+  #stage { position: absolute; left: 0; right: 0; bottom: 0; height: calc(100% - 88px); }
+
+  /* 两个视频层交替：素材自带 alpha（背景 alpha≈1/255），靠 SVG 滤镜扣掉一档归零 */
+  video.layer {
+    position: absolute; left: 0; top: 0; width: 100%; height: 100%;
+    object-fit: contain; pointer-events: none;
+    opacity: 0; transition: opacity .13s linear;
+    filter: url(#alpha-fix);
+  }
+  video.layer.front { opacity: 1; }
+
+  /* 命中区：整窗都能抓，方便拖；实际吃不吃鼠标由主进程轮询决定 */
+  #hit { position: absolute; inset: 0; cursor: grab; background: transparent; }
+  #hit.dragging { cursor: grabbing; }
+
+  #bubble {
+    position: absolute; left: 50%; top: 2px; transform: translateX(-50%) scale(.92);
+    max-width: 94%; padding: 7px 11px; border-radius: 12px;
+    background: rgba(12, 18, 32, .9); color: #eaf3ff;
+    font: 13px/1.42 "Microsoft YaHei", "PingFang SC", sans-serif;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .35), 0 0 0 1px rgba(122, 214, 255, .25) inset;
+    opacity: 0; transition: opacity .18s, transform .18s;
+    pointer-events: none; white-space: pre-wrap; text-align: center; z-index: 3;
+  }
+  #bubble.show { opacity: 1; transform: translateX(-50%) scale(1); }
+  #bubble::after {
+    content: ""; position: absolute; left: 50%; bottom: -6px; width: 10px; height: 10px;
+    transform: translateX(-50%) rotate(45deg); background: rgba(12, 18, 32, .9);
+  }
+#shadow{
+    position: absolute; left: 50%; bottom: 6%; transform: translateX(-50%);
+    width: 46%; height: 11%; border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(16,22,38,.34), rgba(16,22,38,.12) 62%, transparent 78%);
+    filter: blur(4px); pointer-events: none;
+  }
+#sticker{
+    position: absolute; left: 50%; top: 6px; transform: translateX(-50%) scale(.9);
+    max-width: 52%; max-height: 30%; border-radius: 12px;
+    opacity: 0; transition: opacity .16s, transform .16s; pointer-events: none; z-index: 4;
+    box-shadow: 0 6px 18px rgba(0,0,0,.32);
+  }
+  #sticker.show{ opacity: 1; transform: translateX(-50%) scale(1); }
+</style>
+</head>
+<body>
+  <!-- alpha 修正：素材「透明」背景恒为 alpha 1/255，扣掉一档归零（与 dsh-pet 同一条做法） -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="alpha-fix">
+        <feComponentTransfer>
+          <feFuncA type="linear" slope="1" intercept="-0.0039215686" />
+        </feComponentTransfer>
+      </filter>
+    </defs>
+  </svg>
+
+  <div id="stage">
+    <div id="shadow"></div>
+    <video class="layer front" id="v0" muted playsinline preload="auto"></video>
+    <video class="layer" id="v1" muted playsinline preload="auto"></video>
+  </div>
+  <div id="hit"></div>
+  <div id="bubble"></div>
+  <img id="sticker" alt="" />
+<script src="pet.js"></script>
+</body>
+</html>

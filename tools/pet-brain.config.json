@@ -1,0 +1,169 @@
+{
+  "_说明": "pet-brain 的全部可调参数。改完不用重启，主循环每次读都会比对文件时间。",
+  "enabled": true,
+  "pet": {
+    "url": "",
+    "pet_id": "xiaoy",
+    "discover_timeout": 0.35,
+    "cache_sec": 600,
+    "retry_sec": 30
+  },
+  "sense": {
+    "interval_sec": 10,
+    "idle_interval_sec": 60,
+    "pixel_diff_threshold": 0.06
+  },
+  "budget": {
+    "per_hour": 10,
+    "per_day": 10,
+    "bubble_cost": 0.5,
+    "voice_cost": 1,
+    "ignore_backoff_min": 30
+  },
+  "modes": {
+    "silent_titles": [
+      "Team",
+      "会议",
+      "共享",
+      "Meeting",
+      "Zoom"
+    ],
+    "ignore_titles": [
+      "Program Manager",
+      "桌面",
+      "NVIDIA Share",
+      "锁屏"
+    ],
+    "game_exes": [
+      "steam",
+      "wegame",
+      "epic",
+      "genshin",
+      "yuanshen",
+      "naraka",
+      "league"
+    ],
+    "watch_titles": [
+      "哔哩哔哩",
+      "bilibili",
+      "youtube",
+      "爱奇艺",
+      "腾讯视频",
+      "播放器",
+      "PotPlayer"
+    ],
+    "game_say_cooldown_sec": 120,
+    "watch_say_cooldown_sec": 300
+  },
+  "player": {
+    "panel_enabled": false,
+    "activity": 5,
+    "look_interval_sec": 20
+  },
+  "climb": {
+    "enabled": true,
+    "cooldown_sec": 90,
+    "edge": "top-right",
+    "duration_ms": 800,
+    "inset": 40,
+    "only_idle": true
+  },
+  "watch_screen": {
+    "enabled": true,
+    "every_sec": 60,
+    "min_chars": 12,
+    "error_words": [
+      "错误",
+      "失败",
+      "报错",
+      "error",
+      "exception",
+      "cannot"
+    ],
+    "quiet_words": [
+      "密码",
+      "支付",
+      "验证码",
+      "银行卡",
+      "登录"
+    ]
+  },
+  "night": {
+    "from": "00:00",
+    "to": "07:00",
+    "allow_urgent": true
+  },
+  "say": {
+    "use_llm": false,
+    "max_chars": 24,
+    "with_voice": true,
+    "templates": {
+      "idle": [
+        "在呢",
+        "我在这儿",
+        "嗯？",
+        "看看你在忙什么",
+        "安静看一会儿",
+        "要不要喝口水",
+        "我趴这儿",
+        "你忙你的",
+        "有事喊我",
+        "伸个懒腰"
+      ],
+      "switch": [
+        "换了个界面啊",
+        "这个看着眼熟",
+        "又在弄这个",
+        "这个界面好看",
+        "换到哪儿去了",
+        "哦，是这里"
+      ],
+      "error": [
+        "这个报错要不要我念",
+        "红了",
+        "这里有错",
+        "这一段好像不对劲",
+        "编译又炸了",
+        "要不要看看日志"
+      ],
+      "watch": [
+        "这个我也在看",
+        "有点意思",
+        "这里笑死",
+        "别快进这段",
+        "这段我记住了",
+        "好看"
+      ],
+      "game": [
+        "这波没了",
+        "稳住",
+        "再来一把",
+        "别急，还有机会",
+        "这操作可以",
+        "差一点"
+      ],
+      "late": [
+        "这个点了",
+        "还不睡？",
+        "熬太晚了",
+        "早点歇吧"
+      ]
+    }
+  },
+  "privacy": {
+    "skip_keywords": [
+      "密码",
+      "支付",
+      "银行卡",
+      "验证码",
+      "登录"
+    ],
+    "keep_screenshots": false
+  },
+  "paths": {
+    "log": "runtime/pet-brain.log",
+    "state": "runtime/pet-brain-state.json",
+    "identity": "persona/身体的我.md"
+  },
+  "force_mode": null
+}

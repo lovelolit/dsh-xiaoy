@@ -1,0 +1,5 @@
+# dsh-xiaoy：把插件插进 Host；设置页由 package.json 的 dsh.client 挂上去
+- insert:
+    - id: xiaoy
+      name: dsh-xiaoy
+      config: {}
