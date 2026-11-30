@@ -10,5 +10,44 @@
     "text_lang": "all_zh",
     "version": "v5dev",
     "note": "自带音色：需要用 Release 里的权重或自己训练的 GPT-SoVITS 音色，配 XIAOY_OWN_REF / XIAOY_OWN_REF_TEXT"
+  },
+  "kotone": {
+    "name": "渊上琴音",
+    "dir": "<Fabric>/User_Data/characters/community-72370593e4b2ede23e05a4f7",
+    "gpt": "<Fabric>/User_Data/characters/community-72370593e4b2ede23e05a4f7/models/gpt.ckpt",
+    "sovits": "<Fabric>/User_Data/characters/community-72370593e4b2ede23e05a4f7/models/sovits.pth",
+    "ref": "..\\assets\\voice-refs\\kotone.wav",
+    "prompt": "いい天気……午後はマリンスーツを干さないと。",
+    "prompt_lang": "ja",
+    "text_lang": "ja",
+    "version": "v5turbo",
+    "note": "日语声线：读日语（中文先翻成日语再念）。需要该角色模型在 Fabric 里已就绪，否则自动回落系统音",
+    "translate": "ja"
+  },
+  "arona": {
+    "name": "阿洛娜",
+    "dir": "<Fabric>/User_Data/characters/community-d1d3d664c57c2c94f96e6f50",
+    "gpt": "<Fabric>/User_Data/characters/community-d1d3d664c57c2c94f96e6f50/models/gpt.ckpt",
+    "sovits": "<Fabric>/User_Data/characters/community-d1d3d664c57c2c94f96e6f50/models/sovits.pth",
+    "ref": "..\\assets\\voice-refs\\arona.wav",
+    "prompt": "通常授業！課外授業！自由時間！どれを選びますか？",
+    "prompt_lang": "ja",
+    "text_lang": "ja",
+    "version": "v5turbo",
+    "note": "日语声线：读日语（中文先翻成日语再念）。需要该角色模型在 Fabric 里已就绪，否则自动回落系统音",
+    "translate": "ja"
+  },
+  "mika": {
+    "name": "圣园未花",
+    "dir": "<Fabric>/User_Data/characters/community-d477a7a30c9e047022e1054e",
+    "gpt": "<Fabric>/User_Data/characters/community-d477a7a30c9e047022e1054e/models/gpt.ckpt",
+    "sovits": "<Fabric>/User_Data/characters/community-d477a7a30c9e047022e1054e/models/sovits.pth",
+    "ref": "..\\assets\\voice-refs\\mika.wav",
+    "prompt": "私も昔、これと似たようなの持ってたなぁ…。",
+    "prompt_lang": "ja",
+    "text_lang": "ja",
+    "version": "v5turbo",
+    "note": "日语声线：读日语（中文先翻成日语再念）。需要该角色模型在 Fabric 里已就绪，否则自动回落系统音",
+    "translate": "ja"
   }
 }

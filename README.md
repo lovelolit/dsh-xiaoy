@@ -89,6 +89,10 @@ python tools/setup.py --install        # 装缺的 pip 包
 
 ### 换成别的音色 / 多音色
 
+包里自带四副嗓子：小Y（自己训练的音色，需 Release 权重）、渊上琴音、阿洛娜、圣园未花（后三条是日语声线）。
+
+三条日语声线要能出声，还需要在 GPT-SoVITS 的 `User_Data/characters/` 里**有对应的角色模型**（包内不带，体积各约 220 MB）；模型不在时会自动回落系统音，不会报错。参考音频已放在 `assets/voice-refs/`。
+
 音色表在 `tools/voice-chars.json`，结构看 `tools/voice-chars.example.json`：
 
 ```json
@@ -98,7 +102,7 @@ python tools/setup.py --install        # 装缺的 pip 包
     "dir": "<角色目录>",
     "gpt": "<角色目录>/models/gpt.ckpt",
     "sovits": "<角色目录>/models/sovits.pth",
-    "ref": "tools/voice-refs/mika.wav",
+    "ref": "../assets/voice-refs/mika.wav",
     "prompt": "参考音频里逐字一致的那句话",
     "prompt_lang": "ja",
     "text_lang": "ja",
@@ -108,9 +112,9 @@ python tools/setup.py --install        # 装缺的 pip 包
 }
 ```
 
-- `ref` 是 3~10 秒的参考音频，自己放一份到 `tools/voice-refs/`，`prompt` 必须与它逐字一致。
+- `ref` 是 3~10 秒的参考音频，放进 `assets/voice-refs/`，`prompt` 必须与它逐字一致。
 - `text_lang` 决定用哪种语言的音素；带 `translate` 的角色会先把中文翻成目标语言再念（这里 `ja` 就是先说日语），代价是新句子要多等一次翻译，约 2~9 秒。
-- 加完保存，配置页「音色」和胶囊右键菜单里就会出现。
+- 加完保存，配置页「音色」里就会出现。
 - 缓存键含角色，所以每换一副嗓子要重新合成；插件会在开机和换音色后各预热一趟常用台词（小Y 60 句，其它角色 18 句），预热过的句子 0.2~0.4 秒出声。
 
 ## 环境变量
